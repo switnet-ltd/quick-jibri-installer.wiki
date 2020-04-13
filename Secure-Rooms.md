@@ -31,7 +31,7 @@ prosodyctl deluser user@YOUR.DOMAIN.LTD
 ```
 
 where *user* can be changed for the one you need.\
-Also *your.domain.ltd* can be changed from your *domain.com* or *sub.domain.com*
+Also *your.domain.ltd* can be changed from your *domain.com* or *sub.domain.com* corresponding to your Jitsi Meet domain.
 
 Once you are to login on the your Jitsi Meet instance with secure rooms enabled, you can use any of the following formats for the user,
 
