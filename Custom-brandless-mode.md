@@ -4,7 +4,7 @@ We recognize the effort invested by the **Jitsi project and developers** from ea
 
 This custom mode is set in case you need a brandless environment that prevents branding to surpass the importance on the meetings.
 
-\############################### **WARNING **#################################\
+\############################### **WARNING** #################################\
 We will not be responsible for any misconfiguration or damage on your setup.\
 Only make changes if you know what you are doing or if you agree with the responsibility you get by modifying your environment setup.\
 \#########################################################################
@@ -54,7 +54,7 @@ Some few components at the WebUI can be tweak at:
 
 We want to close by repeating us in case you miss it the first time:
 
-\############################### **WARNING **#################################\
+\############################### **WARNING** #################################\
 We will not be responsible for any misconfiguration or damage on your setup.\
 Only make changes if you know what you are doing or if you agree with the responsibility you get by modifying your environment setup.\
 \#########################################################################
