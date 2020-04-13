@@ -41,7 +41,7 @@ or only,
 
 * user
 
-to login on the interface.
+and the corresponding password to login on the interface.
 
 ### User listing
 
