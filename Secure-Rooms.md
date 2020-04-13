@@ -10,7 +10,7 @@ Here we document the prosody commands to manage your users on the server.
 
 ### Commands
 
-In server/vm/vps using root USER, please use any of the following orders,
+In server/vm/vps using root user, please use any of the following orders,
 
 To add new user,
 
