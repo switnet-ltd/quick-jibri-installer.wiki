@@ -1,5 +1,3 @@
-# Jibri Recordings
-
 Here we'll document information that might be relevant to the use of Jibri. Topics will be added according to feedback.
 
 ## Setup Dropbox app
