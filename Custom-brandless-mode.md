@@ -1,5 +1,3 @@
-# Custom brandless mode
-
 We recognize the effort invested by the **Jitsi project and developers** from early stages up to this point, and invite enterprise environments to ask for **8x8, Inc** services.
 
 This custom mode is set in case you need a brandless environment that prevents branding to surpass the importance on the meetings.
