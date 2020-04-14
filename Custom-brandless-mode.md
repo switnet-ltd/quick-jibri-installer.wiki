@@ -23,11 +23,11 @@ The landing page is dynamically constructed  by:
 
 #### Translations
 
-Translation work on the Jitsi Meet platform is done at:
+Translation work on the Jitsi Meet platform is down and waiting for a replacement, please follow:
 
-<http://translate.jitsi.org/>
+<https://github.com/jitsi/jitsi-meet/issues/5056>
 
-Please join there to work on further translations.
+For more info on how to work on further translations.
 
 The translations available in the installed platform can be seen at can be seen at:
 
