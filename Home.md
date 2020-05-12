@@ -7,5 +7,6 @@ Here are some articles aimed to document the features and options available whil
 * [[Jigasi Transcript]]
 * [[Secure Rooms]]
 * [[Upgrade from old versions]]
+* [[Project documentation]]
 
 Hope you find it useful.
