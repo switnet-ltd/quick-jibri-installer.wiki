@@ -1,4 +1,4 @@
-# Firewall Setup
+# Setup rules
 
 The following ports need to be open in your firewall, to allow traffic to the Jitsi Meet server:
 
