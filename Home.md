@@ -8,5 +8,6 @@ Here are some articles aimed to document the features and options available whil
 * [[Secure Rooms]]
 * [[Upgrade from old versions]]
 * [[Project documentation]]
+* [[Firewall]]
 
 Hope you find it useful.
