@@ -25,7 +25,7 @@ Overwrite the whole content of this file with the JSON key file content you alre
 In order to launch Jigasi Transcript on the room.
 
 1. Enable Subtitles `cc` button
-2. That's it, a transcript user should join and be transcript the text.
+2. That's it, a transcript user should join and be transcribing the text.
 
 Whenever you or your guest speak you'll be able to see the transcript with your lead by your nickname.
 
