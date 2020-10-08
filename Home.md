@@ -5,7 +5,7 @@ Here are some articles aimed to document the features and options available whil
 ## QJI related docs,
 * [[Custom brandless mode]]
 * [[Firewall]]
-* [[Jibri Nodes]]
+* [[Setup and Jibri Nodes]]
 * [[Jigasi Transcript]]
 * [[Secure Rooms]]
 * [[Upgrade from old versions]]
