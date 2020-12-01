@@ -5,7 +5,7 @@ The following ports need to be open in your firewall, to allow traffic to the Ji
 * Nginx/Let's Encrypt - 80 TCP
 * Nginx/Jitsi Preload - 443 TCP
 * Firewall Media Fallback - 4443 TCP
-* General Media Traffic - 10000 UDP
+* Jitsi videobridge - 10000 UDP
 * Jibri communication - 5222 TCP
 * Prosody - 5347 TCP
 * SSH - 22 TCP
