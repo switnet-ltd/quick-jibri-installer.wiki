@@ -1,4 +1,4 @@
-Disclaimer: Notes here are based on our experience, not rules by Amazon so they are subject to our tests and perception. 
+**Disclaimer:** Notes here are based on our experience, not rules by Amazon so they are subject to our tests and perception. 
 
 ## Jibri 
 We have noted that **t2** is the AWS line that allows to load the generic kernel needed for the sound driver used by Jibri.<br />
